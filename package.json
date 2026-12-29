@@ -1,0 +1,15 @@
+{
+  "name": "oath",
+  "version": "1.0.0",
+  "description": "A 3D website for an invented game. You control the film by scrolling.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node serve.mjs",
+    "model": "node make-model.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  }
+}

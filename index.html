@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OATH: the blade that remembers</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<body data-design="ember">
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="film"></div>
+<header><b>OATH</b><button id="sound" aria-pressed="false">Turn on sound</button></header>
+
+<main>
+  <section data-from="-0.1" data-to="0.075" class="open"><h1>The blade that remembers</h1><p>Every promise you make is written into it. Every promise you break, breaks it.</p><i>Scroll</i></section>
+  <section data-from="0.16" data-to="0.27" class="left"><h2>Your words, cut in steel</h2><p>Swear to protect a village, and a rune appears. Keep your word and it burns for the rest of the game.</p></section>
+  <section data-from="0.31" data-to="0.42" class="right"><h2>It is always watching</h2><p>The eye in the guard sees what you do when nobody else is there.</p></section>
+  <section data-from="0.48" data-to="0.62" class="apart"><h2>Seven pieces. Seven promises.</h2></section>
+  <section data-from="0.68" data-to="0.83" class="left fate"><h2>What is your word worth?</h2><p id="fate-text"></p><div id="fates" role="group" aria-label="How you keep your word"></div></section>
+  <section data-world data-from="0.06" data-to="0.34" class="place"><h2>The Field of the Fallen</h2><p>Every giant sword here was somebody's promise.</p></section>
+  <section data-world data-from="0.46" data-to="0.66" class="place east"><h2>Lastlight</h2><p>The only village that still trusts strangers. What you promise here, everybody hears.</p></section>
+  <section data-world data-from="0.7" data-to="0.95" class="place east"><h2>The Hollow Crown</h2><p>The king swore he would never leave. He is still inside.</p></section>
+  <section data-from="0.965" data-to="1.1" class="end"><h2>Give your word</h2><button id="swear"><span>Hold to swear</span></button><small>OATH is an invented game, made to show 3D on the web.</small></section>
+</main>
+<div id="labels" aria-hidden="true"></div>
+<nav aria-label="Designs"></nav>
+<div id="veil"></div>
+<div id="flash"></div>
+<script type="importmap">{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }</script>
+<script type="module" src="film.js"></script>
+</body>
+</html>
