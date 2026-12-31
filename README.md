@@ -2,7 +2,11 @@
 
 A 3D website for a game that does not exist. In its world, your sword remembers every promise you make, and breaks when you break one. You control the whole film by scrolling.
 
-![Scenes from the film](designs/ember-final.jpg)
+### [Open OATH in your browser](https://muvahhid-cloud.github.io/OATH/)
+
+Scroll slowly and turn on the sound. Made for computers, not for phones.
+
+[![Scenes from the film](designs/ember-final.jpg)](https://muvahhid-cloud.github.io/OATH/)
 
 ## Run it
 
